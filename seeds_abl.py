@@ -19,7 +19,7 @@ def cascade_w2(Yu,Mu,binit,blit,gam,wpen,sg,ep=200,seed=0):
     mdl.eval()
     with torch.no_grad(): return mdl(Xt).numpy()[:,KI]
 
-B=(-.5,2.5,-.5); NS=6; rng=np.random.default_rng(1)
+B=(-.5,2.5,-.5); NS=24; rng=np.random.default_rng(1)
 def shuf(a,ok):
     b=a.copy(); v=b[ok].copy(); rng.shuffle(v); b[ok]=v; return b
 res={}

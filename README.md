@@ -42,7 +42,8 @@ column they sit in.
 `fig1_final.py`, `fig2_final.py`, `fig3_final.py`, `fig4_cov.py` and
 `figS1_final.py` regenerate Figures 1 to 4 and Figure S1 from the files above.
 Run them from the repository root; all paths are relative to it. Each writes a
-PNG at 600 dpi for a 171 mm column width and a vector PDF.
+PNG at 600 dpi for a 171 mm column width and a vector PDF. `toc.py` writes the
+table-of-contents graphic at 8 by 4 cm.
 
 ## Reproducing
 
@@ -53,8 +54,9 @@ python fig1_final.py
 
 The result files in this repository are the ones the manuscript reports, so the
 figures can be regenerated without rerunning the fits. The cascade network takes
-roughly a minute per seed on CPU; `seeds_abl.py` and `seeds_abl_re.py` run six
-seeds each.
+roughly a minute per seed on CPU; `seeds_abl.py` and `seeds_abl_re.py` run
+twenty-four seeds each and take about a minute in total. Both are deterministic:
+rerunning either reproduces its JSON byte for byte.
 
 ## Licence
 

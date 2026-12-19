@@ -19,7 +19,7 @@ def cascade_w2(Yu,Mu,binit,blit,gam,wpen,sg,ep=200,seed=0):
     mdl.eval()
     with torch.no_grad(): return mdl(Xt).numpy()[:,KI]
 
-B=(-.5,2.5,-.5); NS=6; rng=np.random.default_rng(7)
+B=(-.5,2.5,-.5); NS=24; rng=np.random.default_rng(7)
 def shuf(a,ok):
     b=a.copy(); v=b[ok].copy(); rng.shuffle(v); b[ok]=v; return b
 res={}
@@ -44,4 +44,4 @@ for cp,nm in (("pen","linear|pen"),("add","linear|add")):
     res[nm]=dict(measured=m,shuffled=sv)
     print("%-10s measured %.4f +- %.4f | shuffled %.4f +- %.4f"
           %(nm,np.mean(m),np.std(m,ddof=1),np.mean(sv),np.std(sv,ddof=1)),flush=True)
-json.dump(res,open("seeds_abl_re.json","w"),indent=1); print("\nsaved seeds_abl.json")
+json.dump(res,open("seeds_abl_re.json","w"),indent=1); print("\nsaved seeds_abl_re.json")

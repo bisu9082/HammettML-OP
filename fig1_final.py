@@ -99,9 +99,9 @@ for i,(arch,coup,col,mk) in enumerate(CELLS):
     d.bar(i-w/2-.012,me.mean(),w,color=col,ec="none",zorder=3)
     d.bar(i+w/2+.012,sv.mean(),w,color=TINT[col],ec=col,lw=1.0,hatch="////",zorder=3)
     for vals,xc in ((me,i-w/2-.012),(sv,i+w/2+.012)):
-        d.plot(xc+jit.uniform(-.075,.075,len(vals)),vals,"o",ms=2.7,mfc=INK,mec="white",mew=.45,zorder=6)
-    d.text(i,min(max(me.max(),sv.max())*2.1,0.20),"%.2f×"%(sv.mean()/me.mean()),
-           ha="center",fontsize=7.3,color=MUT)
+        d.plot(xc+jit.uniform(-.105,.105,len(vals)),vals,"o",ms=2.1,mfc=INK,mec="white",mew=.35,zorder=6)
+    d.text(i,1.18,"%.2f×"%(sv.mean()/me.mean()),
+           ha="center",va="center",fontsize=7.3,color=MUT)
 d.axhline(TAU,ls=(0,(5,2.6)),color="#2b3a45",lw=1.2,zorder=4)
 d.text(2.49,TAU*1.25,r"$\tau$",fontsize=8.4,color="#2b3a45",ha="right",va="bottom")
 d.set_yscale("log"); d.set_ylim(1.5e-3,2.2); d.set_xlim(-.58,2.58)
