@@ -1,0 +1,133 @@
+name,value,unit,constant_type,pH,T_C_raw,T_C_min,T_C_max,evidence,source,tier,ref_code,retrieval_date,log_k,current_log_k,delta,condition_mismatch,agreement_with_prior,suspect_study_duration,temperature_outlier,label_contradicts_data,mechanism_violation,internal_note_conflict,no_value_reason,kB_fitted,kN_fitted,n_pH_used,kB_boundary,max_logres
+Phorate,3.195,d,DT50,7,20,20,20,compiled,PPDB,A4,A4,2026-12-14,-0.664,-3.0,2.336,0,,0,0,0,0,0,,5.3779e+03,2.5935e-01,3,0,0.117
+Phosmet,0.2997,d,DT50,7,20,20,20,compiled,PPDB,A5,A5,2026-12-14,0.364,-1.854,2.218,0,,0,0,0,0,0,,4.5625e+05,1.9260e+00,3,0,1.365
+Parathion,260.0,d,DT50,7,20,20,20,compiled,PPDB,L3,L3,2026-12-14,-2.574,-1.201,-1.373,0,,0,0,0,0,0,,3.2552e+02,3.6366e-03,3,0,0.057
+Diazinon,138.0,d,DT50,7,20,20,20,compiled,PPDB,L3,L3,2026-12-14,-2.299,-4.0,1.701,0,,0,0,0,0,0,,3.0652e+02,5.8891e-03,3,0,0.11
+Sulfotep,8.2,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,L3,L3,2026-12-14,-1.073,-3.0,1.927,0,,0,0,0,1,0,,0.0000e+00,1.0561e-01,3,1,0.099
+Bromophos-ethyl,27,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,K4,K4,2026-12-14,-1.591,-3.097,1.506,0,,0,0,0,0,0,,,,,,
+Terbufos,6.5,d,DT50,7,20,20,20,compiled,PPDB,K4,K4,2026-12-14,-0.972,-2.301,1.329,0,,0,0,0,0,0,,,,,,
+Chlorpyrifos-methyl,21,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,A5,A5,2026-12-14,-1.481,-2.77,1.289,0,,0,0,0,0,0,,1.4705e+03,3.8589e-02,3,0,0.177
+Fenamiphos,304.0,d,DT50,7,20,20,20,compiled,PPDB,A5,A5,2026-12-14,-2.642,-2.155,-0.487,0,,0,0,0,0,0,,6.3142e-01,2.8919e-03,3,0,0.099
+Malathion,6.2,d,DT50,7,20,20,20,compiled,PPDB,A5,A5,2026-12-14,-0.952,-0.745,-0.207,0,,0,0,0,0,0,,1.3069e+05,8.8057e-02,3,0,1.132
+Mevinphos,17,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,K4,K4,2026-12-14,-1.39,-1.398,0.008,0,,0,0,0,0,0,,,,,,
+Dichlorvos,4.7,d,DT50,7,20,20,20,compiled,PPDB,A5,A5,2026-12-14,-0.831,-0.796,-0.035,0,,0,0,0,0,0,,,,,,
+Naled,0.7,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,F3,F3,2026-12-14,-0.004,-0.155,0.151,0,,0,0,0,0,0,,,,,,
+Chlorfenvinphos,125,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,B4,B4,2026-12-14,-2.256,-2.0,-0.256,0,,0,0,0,0,0,,1.9826e+02,9.3772e-03,4,0,0.075
+Methidathion,27,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,K4,K4,2026-12-14,-1.591,-2.301,0.71,0,,0,0,0,0,0,,,,,,
+Ethion,146,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,F4,F4,2026-12-14,-2.324,-3.222,0.898,0,,0,0,0,0,0,,,,,,
+Azinphos-ethyl,13,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,K4,K4,2026-12-14,-1.273,-2.0,0.727,0,,0,0,0,0,0,,,,,,
+Phosalone,321.0,d,DT50,7,20,20,20,compiled,PPDB,A5,A5,2026-12-14,-2.666,-1.699,-0.967,0,,0,0,0,0,0,,,,,,
+Phosphamidon,36,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,K4,K4,2026-12-14,-1.715,-1.0,-0.715,0,,0,0,0,0,1,,6.7571e+03,2.2352e-02,3,0,0.118
+Isofenphos,365.0,d,DT50,7,20,20,20,compiled,PPDB,L3,L3,2026-12-14,-2.721,-2.301,-0.42,0,,1,0,0,0,0,,,,,,
+Vamidothion,119,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,K3,K3,2026-12-14,-2.235,-1.523,-0.712,0,,0,0,0,0,0,,,,,,
+Edifenphos,19,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,L3,L3,2026-12-14,-1.438,-2.301,0.863,0,,0,0,0,0,0,,,,,,
+Pyrazophos,41,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,Q2,Q2,2026-12-14,-1.772,-2.523,0.751,0,,0,0,0,0,0,,,,,,
+Pyridaphenthion,46,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,L3,L3,2026-12-14,-1.822,-2.699,0.877,0,,0,0,0,0,0,,9.0678e+02,1.6541e-02,3,0,0.236
+Heptenophos,13,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,K4,K4,2026-12-14,-1.273,-0.523,-0.75,0,,0,0,0,0,0,,,,,,
+Pirimiphos-methyl,117,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,A4,A4,2026-12-14,-2.227,-3.0,0.773,0,,0,0,0,0,0,,,,,,
+Quinalphos,39,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,L2,L2,2026-12-14,-1.75,-2.301,0.551,0,,0,0,0,0,1,,3.8795e+02,2.2790e-02,4,0,0.108
+Triazophos,140,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,K4,K4,2026-12-14,-2.305,-2.699,0.394,0,,0,0,0,0,0,,,,,,
+Trichlorfon,1.6,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,A5,A5,2026-12-14,-0.363,0.204,-0.567,0,,0,0,0,0,0,,3.1666e+06,1.8025e-01,3,0,1.491
+Monocrotophos,134,d,DT50,7,20,20,20,compiled(source-verified 2026-12-14),PPDB,P3,P3,2026-12-14,-2.286,-1.301,-0.985,0,,0,0,0,0,0,,,,,,
+Oxydemeton-methyl,73.0,d,DT50,7,20,20,20,compiled,PPDB,A5,A5,2026-12-14,-2.022,-1.097,-0.925,0,,0,0,0,0,0,,2.6864e+04,1.1433e-02,3,0,0.19
+Chlorpyrifos,53.5,d,DT50,7,20,20,20,compiled,PPDB,A5,A5,2026-12-14,-1.888,-2.854,0.966,0,,0,0,0,0,0,,2.6308e+03,1.7426e-02,3,0,0.287
+Dimethoate,68.0,d,DT50,7,20,20,20,compiled,PPDB,A5,A5,2026-12-14,-1.992,-1.585,-0.407,0,,0,0,0,0,0,,1.4637e+04,6.1255e-03,3,0,0.881
+Disulfoton,300.0,d,DT50,7,20,20,20,compiled,PPDB,P3,P3,2026-12-14,-2.636,-3.0,0.364,0,,0,0,0,0,0,,2.5687e+02,6.0144e-03,3,0,0.222
+Methamidophos,5.0,d,DT50,7,20,20,20,compiled,PPDB,C4,C4,2026-12-14,-0.858,-1.699,0.841,0,,0,0,0,0,0,,1.3369e+04,8.0329e-02,3,0,1.604
+Fenitrothion,183.0,d,DT50,7,20,20,20,compiled,PPDB,A5,A5,2026-12-14,-2.422,-2.959,0.537,0,,0,0,0,0,0,,3.6679e+02,8.0533e-03,3,0,0.135
+Profenofos,14.6,d,DT50,7,20,20,20,compiled,PPDB,K4,K4,2026-12-14,-1.324,-2.301,0.977,0,,0,0,0,0,0,FLAG_UNVERIFIED_pending_refetch,1.9817e+05,2.3158e-02,3,0,0.545
+Parathion,0.0027,per day,k_obs,7,22,22.0,22.0,handbook,ARS PPD,ARS,9PME10,2026-12-14,-2.569,-1.201,-1.368,0,,0,0,0,0,0,,3.2552e+02,3.6366e-03,3,0,0.057
+Methyl parathion,0.017,per day,k_obs,7,25,25.0,25.0,handbook,ARS PPD,ARS,9PME10,2026-12-14,-1.77,-1.143,-0.627,0,,0,0,0,0,0,,7.5012e+02,1.3436e-02,3,0,0.128
+Chlorpyrifos,0.0236,per day,k_obs,7,25,25.0,25.0,manufacturer,ARS PPD,ARS,6DOWCH,2026-12-14,-1.627,-2.854,1.227,0,,0,0,0,0,0,,2.6308e+03,1.7426e-02,3,0,0.287
+Fenitrothion,0.008,per day,k_obs,7,22,22.0,22.0,handbook,ARS PPD,ARS,9PME10,2026-12-14,-2.097,-2.959,0.862,0,,0,0,0,0,0,,3.6679e+02,8.0533e-03,3,0,0.135
+Malathion,0.11,per day,k_obs,7,25,25.0,25.0,manufacturer,ARS PPD,ARS,9AMCY1,2026-12-14,-0.959,-0.745,-0.214,0,,0,0,0,0,0,,1.3069e+05,8.8057e-02,3,0,1.132
+Dichlorvos,0.239,per day,k_obs,7,,,,handbook,ARS PPD,ARS,9PME10,2026-12-14,-0.622,-0.796,0.174,0,,0,0,0,0,0,,,,,,
+Diazinon,0.005,per day,k_obs,7,25,25.0,25.0,manufacturer,ARS PPD,ARS,9CIBAG,2026-12-14,-2.301,-4.0,1.699,0,,0,0,0,0,0,,3.0652e+02,5.8891e-03,3,0,0.11
+Dimethoate,0.001,per day,k_obs,7,25,25.0,25.0,manufacturer,ARS PPD,ARS,9AMCY1,2026-12-14,-3.0,-1.585,-1.415,0,,0,0,0,0,0,,1.4637e+04,6.1255e-03,3,0,0.881
+Fenthion,0.027,per day,k_obs,7,30,30.0,30.0,manufacturer,ARS PPD,ARS,6MILES,2026-12-14,-1.569,-3.0,1.431,0,,0,0,0,0,0,,2.9143e+02,1.5818e-02,3,0,0.046
+Phorate,0.223,per day,k_obs,7,25,25.0,25.0,manufacturer,ARS PPD,ARS,9AMCY1,2026-12-14,-0.652,-3.0,2.348,0,,0,0,0,0,0,,5.3779e+03,2.5935e-01,3,0,0.117
+Disulfoton,0.0299,per day,k_obs,7,40,40.0,40.0,manufacturer,ARS PPD,ARS,6MILES,2026-12-14,-1.524,-3.0,1.476,0,,0,1,0,0,0,,2.5687e+02,6.0144e-03,3,0,0.222
+Azinphos-methyl,0.0275,per day,k_obs,7,30,30.0,30.0,manufacturer,ARS PPD,ARS,6MILES,2026-12-14,-1.561,-1.854,0.293,0,,0,0,0,0,0,,1.6425e+04,1.3355e-02,3,0,0.1
+Methamidophos,0.025,per day,k_obs,7,25,25.0,25.0,manufacturer,ARS PPD,ARS,6MILES,2026-12-14,-1.602,-1.699,0.097,0,,0,0,0,0,0,,1.3369e+04,8.0329e-02,3,0,1.604
+Fenamiphos,0.0023,per day,k_obs,7,25,25.0,25.0,manufacturer,ARS PPD,ARS,6MILES,2026-12-14,-2.638,-2.155,-0.483,0,,0,0,0,0,0,,6.3142e-01,2.8919e-03,3,0,0.099
+Profenofos,0.0289,per day,k_obs,7,25,25.0,25.0,manufacturer,ARS PPD,ARS,9CIBAG,2026-12-14,-1.539,-2.301,0.762,0,,0,0,0,0,0,,1.9817e+05,2.3158e-02,3,0,0.545
+Tetrachlorvinphos,0.016,per day,k_obs,7,50,50.0,50.0,handbook,ARS PPD,ARS,9PME10,2026-12-14,-1.796,-3.398,1.602,0,,0,1,0,0,0,,,,,,
+Oxydemeton-methyl,0.0175,per day,k_obs,7,25,25.0,25.0,manufacturer,ARS PPD,ARS,6MILES,2026-12-14,-1.757,-1.097,-0.66,0,,0,0,0,0,0,,2.6864e+04,1.1433e-02,3,0,0.19
+Phosmet,1.39,per day,k_obs,7,20,20.0,20.0,handbook,ARS PPD,ARS,9PMED8,2026-12-14,0.143,-1.854,1.997,0,,0,0,0,0,0,,4.5625e+05,1.9260e+00,3,0,1.365
+Trimethyl phosphate,0.0015552,per day,k_h,7,25,25,25,compiled,Mabey & Mill 1978,primary,Table 5.11,2026-12-14,-2.808,-1.699,-1.109,0,,0,0,0,0,0,,,,,,
+Triethyl phosphate,0.0003456,per day,k_h,7,25,25,25,"extrapolated, assumed EN 136 kJ/mol",Mabey & Mill 1978,primary,Table 5.11,2026-12-14,-3.461,-2.0,-1.461,0,,0,0,0,0,0,,,,,,
+Triphenyl phosphate,0.0014688,per day,k_h,7,25,25,25,"extrapolated, assumed dE 95 kJ/mol",Mabey & Mill 1978,primary,Table 5.11,2026-12-14,-2.833,-1.301,-1.532,0,,0,0,0,0,0,,,,,,
+Cyanophos,,,no value found,,,,,none,PPDB hydrolysis field empty; absent from ARS,,,2026-12-14,,-0.301,,0,,0,0,0,0,0,search_failure,,,,,
+Bromophos,,,no value found,,,,,none,"PPDB reports the qualitative word Stable, not a number",,,2026-12-14,,-3.097,,0,,0,0,0,0,0,search_failure,,,,,
+Acephate,,,no value found,,,,,none,ARS hydrolysis field blank,,,2026-12-14,,-2.0,,0,,0,0,0,0,0,search_failure,,,,,
+EPN,,,no value found,,,,,none,ARS hydrolysis field blank,,,2026-12-14,,-2.523,,0,,0,0,0,0,0,search_failure,,,,,
+Pirimiphos-ethyl,,,no value found,,,,,none,ARS hydrolysis field blank,,,2026-12-14,,-3.0,,0,,0,0,0,0,0,search_failure,,,,,
+Phenthoate,,,no value found,,,,,none,ARS hydrolysis field blank,,,2026-12-14,,-1.699,,0,,0,0,0,0,0,search_failure,,,,,
+Carbophenothion,,,no value found,,,,,none,ARS hydrolysis field blank,,,2026-12-14,,-2.699,,0,,0,0,0,0,0,search_failure,,,,,
+Isofenphos,,,no value found,,,,,none,"ARS gives <0.023, a detection limit at pH 5, 7 and 9 alike",,,2026-12-14,,-2.301,,0,,0,0,0,0,0,search_failure,,,,,
+Phosalone,,,no value found,,,,,none,ARS gives a pH 5 value only,,,2026-12-14,,-1.699,,0,,0,0,0,0,0,search_failure,,,,,
+Terbufos,,,no value found,,,,,none,"ARS gives pH ranges only, no pH 7 value",,,2026-12-14,,-2.301,,0,,0,0,0,0,0,search_failure,,,,,
+Tributyl phosphate,,,no value found,,,,,none,Burger HW-40910 (1955); IPCS EHC 112; PINFA/Fisk 2022,,,2026-12-14,,-3.097,,0,,0,0,0,0,0,quality_insufficient,,,,,
+Resorcinol bis(diphenyl phosphate),11,d,DT50,4,20-25,20,25,measured(unverified),PINFA/Fisk 2022,secondary,Table 12a,2026-12-14,-1.201,-3.301,2.1,1,,0,0,0,1,0,,,,,,
+Resorcinol bis(diphenyl phosphate),21,d,DT50,9,20-25,20,25,measured(unverified),PINFA/Fisk 2022; ANSES CoRAP,secondary,Table 12a,2026-12-14,-1.481,-3.301,1.82,1,same_dossier_chain,0,0,0,1,0,,,,,,
+Triphenyl phosphate,3,d,DT50,9,20-25,20,25,measured(unverified),PINFA/Fisk 2022,secondary,Table 12a,2026-12-14,-0.636,-1.301,0.665,1,,0,0,0,0,0,,,,,,
+Tricresyl phosphate,6.6,d,DT50,9,20-25,20,25,measured(unverified),PINFA/Fisk 2022,secondary,Table 12a,2026-12-14,-0.979,-1.699,0.72,1,,0,0,0,0,0,,,,,,
+Cresyl diphenyl phosphate,,,no value found,,,,,none,PINFA/Fisk 2022,,,2026-12-14,,-1.523,,0,,0,0,0,0,0,search_failure,,,,,
+2-Ethylhexyl diphenyl phosphate,,,no value found,,,,,none,PINFA/Fisk 2022 ('No hydrolysis found'),,,2026-12-14,,-1.699,,0,,0,0,0,0,0,search_failure,,,,,
+Tris(2-ethylhexyl) phosphate,,,no value found,,,,,none,PINFA/Fisk 2022 ('No hydrolysis found'),,,2026-12-14,,-4.0,,0,,0,0,0,0,0,search_failure,,,,,
+Triisobutyl phosphate,,,no value found,,,,,none,not listed in PINFA; absent from ARS/PPDB,,,2026-12-14,,-3.0,,0,,0,0,0,0,0,search_failure,,,,,
+Chlorfenvinphos,29,d,DT50,1,38,38,38,"compiled(note, source-verified 2026-12-14)",PPDB,L3,L3,2026-12-14,-1.622,,,1,,0,0,0,0,0,derived_from_note,1.9826e+02,9.3772e-03,4,0,0.075
+Chlorfenvinphos,17,d,DT50,9,38,38,38,"compiled(note, source-verified 2026-12-14)",PPDB,L3,L3,2026-12-14,-1.39,,,1,,0,0,0,0,0,derived_from_note,1.9826e+02,9.3772e-03,4,0,0.075
+Chlorfenvinphos,0.05416666666666667,d,DT50,13,20,20,20,"compiled(note, source-verified 2026-12-14)",PPDB,L3,L3,2026-12-14,1.107,,,1,,0,0,0,0,0,derived_from_note,1.9826e+02,9.3772e-03,4,0,0.075
+Chlorpyrifos-methyl,27,d,DT50,4,25,25,25,"compiled(note, source-verified 2026-12-14)",PPDB,A5,A5,2026-12-14,-1.591,,,1,,0,0,0,0,0,derived_from_note,1.4705e+03,3.8589e-02,3,0,0.177
+Chlorpyrifos-methyl,13,d,DT50,9,25,25,25,"compiled(note, source-verified 2026-12-14)",PPDB,A5,A5,2026-12-14,-1.273,,,1,,0,0,0,0,0,derived_from_note,1.4705e+03,3.8589e-02,3,0,0.177
+Naled,4,d,DT50,5,,,,"compiled(note, source-verified 2026-12-14)",PPDB,F3,F3,2026-12-14,-0.761,,,1,,0,0,0,0,0,derived_from_note,,,,,
+Naled,0.1,d,DT50,9,,,,"compiled(note, source-verified 2026-12-14)",PPDB,F3,F3,2026-12-14,0.841,,,1,,0,0,0,0,0,derived_from_note,,,,,
+Phosphamidon,60,d,DT50,5,20,20,20,"compiled(note, source-verified 2026-12-14)",PPDB,L3,L3,2026-12-14,-1.937,,,1,,0,0,0,0,0,derived_from_note,6.7571e+03,2.2352e-02,3,0,0.118
+Phosphamidon,54,d,DT50,7,20,20,20,"compiled(note, source-verified 2026-12-14)",PPDB,L3,L3,2026-12-14,-1.892,,,1,,0,0,0,0,0,derived_from_note,6.7571e+03,2.2352e-02,3,0,0.118
+Phosphamidon,12,d,DT50,9,20,20,20,"compiled(note, source-verified 2026-12-14)",PPDB,L3,L3,2026-12-14,-1.238,,,1,,0,0,0,0,0,derived_from_note,6.7571e+03,2.2352e-02,3,0,0.118
+Pyridaphenthion,72,d,DT50,5,25,25,25,"compiled(note, source-verified 2026-12-14)",PPDB,L3,L3,2026-12-14,-2.017,,,1,,0,0,0,0,0,derived_from_note,9.0678e+02,1.6541e-02,3,0,0.236
+Pyridaphenthion,27,d,DT50,9,25,25,25,"compiled(note, source-verified 2026-12-14)",PPDB,L3,L3,2026-12-14,-1.591,,,1,,0,0,0,0,0,derived_from_note,9.0678e+02,1.6541e-02,3,0,0.236
+Quinalphos,23,d,DT50,3,25,25,25,"compiled(note, source-verified 2026-12-14)",PPDB,L2,L2,2026-12-14,-1.521,,,1,,0,0,0,0,0,derived_from_note,3.8795e+02,2.2790e-02,4,0,0.108
+Quinalphos,39,d,DT50,6,25,25,25,"compiled(note, source-verified 2026-12-14)",PPDB,L2,L2,2026-12-14,-1.75,,,1,,0,0,0,0,0,derived_from_note,3.8795e+02,2.2790e-02,4,0,0.108
+Quinalphos,26,d,DT50,9,25,25,25,"compiled(note, source-verified 2026-12-14)",PPDB,L2,L2,2026-12-14,-1.574,,,1,,0,0,0,0,0,derived_from_note,3.8795e+02,2.2790e-02,4,0,0.108
+Sulfotep,10.7,d,DT50,4,22,22,22,"compiled(note, source-verified 2026-12-14)",PPDB,L3,L3,2026-12-14,-1.189,,,1,,0,0,0,0,0,derived_from_note,0.0000e+00,1.0561e-01,3,1,0.099
+Sulfotep,9.1,d,DT50,9,22,22,22,"compiled(note, source-verified 2026-12-14)",PPDB,L3,L3,2026-12-14,-1.118,,,1,,0,0,0,0,0,derived_from_note,0.0000e+00,1.0561e-01,3,1,0.099
+Trichlorfon,117,d,DT50,5,25,25,25,"compiled(note, source-verified 2026-12-14)",PPDB,A5,A5,2026-12-14,-2.227,,,1,,0,0,0,0,0,derived_from_note,3.1666e+06,1.8025e-01,3,0,1.491
+Trichlorfon,0.021527777777777778,d,DT50,9,25,25,25,"compiled(note, source-verified 2026-12-14)",PPDB,A5,A5,2026-12-14,1.508,,,1,,0,0,0,0,0,derived_from_note,3.1666e+06,1.8025e-01,3,0,1.491
+Edifenphos,2,d,DT50,9,25,25,25,"compiled(note, source-verified 2026-12-14)",PPDB,L3,L3,2026-12-14,-0.46,,,1,,0,0,0,0,0,derived_from_note,,,,,
+Parathion,0.0025,per day,k_obs,4.0,22,22,22,compiled,ARS PPD,ARS,9PME10,2026-12-14,-2.602,,,1,,0,0,0,0,0,multi_pH_from_ARS,3.2552e+02,3.6366e-03,3,0,0.057
+Parathion,0.0053,per day,k_obs,9.0,22,22,22,compiled,ARS PPD,ARS,9PME10,2026-12-14,-2.276,,,1,,0,0,0,0,0,multi_pH_from_ARS,3.2552e+02,3.6366e-03,3,0,0.057
+Chlorpyrifos,0.009,per day,k_obs,5.0,25,25,25,compiled,ARS PPD,ARS,6DOWCH,2026-12-14,-2.046,,,1,,0,0,0,0,0,multi_pH_from_ARS,2.6308e+03,1.7426e-02,3,0,0.287
+Chlorpyrifos,0.044,per day,k_obs,9.0,25,25,25,compiled,ARS PPD,ARS,6DOWCH,2026-12-14,-1.357,,,1,,0,0,0,0,0,multi_pH_from_ARS,2.6308e+03,1.7426e-02,3,0,0.287
+Fenitrothion,0.006,per day,k_obs,4.0,22,22,22,compiled,ARS PPD,ARS,9PME10,2026-12-14,-2.222,,,1,,0,0,0,0,0,multi_pH_from_ARS,3.6679e+02,8.0533e-03,3,0,0.135
+Fenitrothion,0.009,per day,k_obs,9.0,22,22,22,compiled,ARS PPD,ARS,9PME10,2026-12-14,-2.046,,,1,,0,0,0,0,0,multi_pH_from_ARS,3.6679e+02,8.0533e-03,3,0,0.135
+Malathion,0.0065,per day,k_obs,5.0,25,25,25,compiled,ARS PPD,ARS,9AMCY1,2026-12-14,-2.187,,,1,,0,0,0,0,0,multi_pH_from_ARS,1.3069e+05,8.8057e-02,3,0,1.132
+Malathion,1.41,per day,k_obs,9.0,25,25,25,compiled,ARS PPD,ARS,9AMCY1,2026-12-14,0.149,,,1,,0,0,0,0,0,multi_pH_from_ARS,1.3069e+05,8.8057e-02,3,0,1.132
+Dichlorvos,0.022,per day,k_obs,4.0,,,,compiled,ARS PPD,ARS,9PME10,2026-12-14,-1.658,,,1,,0,0,0,0,0,multi_pH_from_ARS,,,,,
+Dichlorvos,0.347,per day,k_obs,9.0,,,,compiled,ARS PPD,ARS,9PME10,2026-12-14,-0.46,,,1,,0,0,0,0,0,multi_pH_from_ARS,,,,,
+Diazinon,0.0578,per day,k_obs,5.0,25,25,25,compiled,ARS PPD,ARS,9CIBAG,2026-12-14,-1.238,,,1,,0,0,0,0,0,multi_pH_from_ARS,3.0652e+02,5.8891e-03,3,0,0.11
+Diazinon,0.009,per day,k_obs,9.0,25,25,25,compiled,ARS PPD,ARS,9CIBAG,2026-12-14,-2.046,,,1,,0,0,0,0,0,multi_pH_from_ARS,3.0652e+02,5.8891e-03,3,0,0.11
+Dimethoate,0.0044,per day,k_obs,5.0,25,25,25,compiled,ARS PPD,ARS,9AMCY1,2026-12-14,-2.357,,,1,,0,0,0,0,0,multi_pH_from_ARS,1.4637e+04,6.1255e-03,3,0,0.881
+Dimethoate,0.154,per day,k_obs,9.0,25,25,25,compiled,ARS PPD,ARS,9AMCY1,2026-12-14,-0.812,,,1,,0,0,0,0,0,multi_pH_from_ARS,1.4637e+04,6.1255e-03,3,0,0.881
+Fenthion,0.022,per day,k_obs,5.0,30,30,30,compiled,ARS PPD,ARS,6MILES,2026-12-14,-1.658,,,1,,0,1,0,0,0,multi_pH_from_ARS,2.9143e+02,1.5818e-02,3,0,0.046
+Fenthion,0.029,per day,k_obs,9.0,30,30,30,compiled,ARS PPD,ARS,6MILES,2026-12-14,-1.538,,,1,,0,1,0,0,0,multi_pH_from_ARS,2.9143e+02,1.5818e-02,3,0,0.046
+Phorate,0.217,per day,k_obs,5.0,25,25,25,compiled,ARS PPD,ARS,9AMCY1,2026-12-14,-0.664,,,1,,0,0,0,0,0,multi_pH_from_ARS,5.3779e+03,2.5935e-01,3,0,0.117
+Phorate,0.313,per day,k_obs,9.0,25,25,25,compiled,ARS PPD,ARS,9AMCY1,2026-12-14,-0.504,,,1,,0,0,0,0,0,multi_pH_from_ARS,5.3779e+03,2.5935e-01,3,0,0.117
+Disulfoton,0.023,per day,k_obs,4.0,40,40,40,compiled,ARS PPD,ARS,6MILES,2026-12-14,-1.638,,,1,,0,1,0,0,0,multi_pH_from_ARS,2.5687e+02,6.0144e-03,3,0,0.222
+Disulfoton,0.0305,per day,k_obs,9.0,40,40,40,compiled,ARS PPD,ARS,6MILES,2026-12-14,-1.516,,,1,,0,1,0,0,0,multi_pH_from_ARS,2.5687e+02,6.0144e-03,3,0,0.222
+Phosmet,0.053,per day,k_obs,4.0,20,20,20,compiled,ARS PPD,ARS,9PMED8,2026-12-14,-1.276,,,1,,0,0,0,0,0,multi_pH_from_ARS,4.5625e+05,1.9260e+00,3,0,1.365
+Phosmet,4.16,per day,k_obs,9.0,20,20,20,compiled,ARS PPD,ARS,9PMED8,2026-12-14,0.619,,,1,,0,0,0,0,0,multi_pH_from_ARS,4.5625e+05,1.9260e+00,3,0,1.365
+Methyl parathion,0.01,per day,k_obs,5.0,25,25,25,compiled,ARS PPD,ARS,9PME10,2026-12-14,-2.0,,,1,,0,0,0,0,0,multi_pH_from_ARS,7.5012e+02,1.3436e-02,3,0,0.128
+Methyl parathion,0.021,per day,k_obs,9.0,25,25,25,compiled,ARS PPD,ARS,9PME10,2026-12-14,-1.678,,,1,,0,0,0,0,0,multi_pH_from_ARS,7.5012e+02,1.3436e-02,3,0,0.128
+Azinphos-methyl,0.0164,per day,k_obs,4.0,30,30,30,compiled,ARS PPD,ARS,6MILES,2026-12-14,-1.785,,,1,,0,1,0,0,0,multi_pH_from_ARS,1.6425e+04,1.3355e-02,3,0,0.1
+Azinphos-methyl,0.2773,per day,k_obs,9.0,30,30,30,compiled,ARS PPD,ARS,6MILES,2026-12-14,-0.557,,,1,,0,1,0,0,0,multi_pH_from_ARS,1.6425e+04,1.3355e-02,3,0,0.1
+Methamidophos,0.002,per day,k_obs,5.0,25,25,25,compiled,ARS PPD,ARS,6MILES,2026-12-14,-2.699,,,1,,0,0,0,0,0,multi_pH_from_ARS,1.3369e+04,8.0329e-02,3,0,1.604
+Methamidophos,0.215,per day,k_obs,9.0,25,25,25,compiled,ARS PPD,ARS,6MILES,2026-12-14,-0.668,,,1,,0,0,0,0,0,multi_pH_from_ARS,1.3369e+04,8.0329e-02,3,0,1.604
+Fenamiphos,0.0028,per day,k_obs,5.0,25,25,25,compiled,ARS PPD,ARS,6MILES,2026-12-14,-2.553,,,1,,0,0,0,0,0,multi_pH_from_ARS,6.3142e-01,2.8919e-03,3,0,0.099
+Fenamiphos,0.0029,per day,k_obs,9.0,25,25,25,compiled,ARS PPD,ARS,6MILES,2026-12-14,-2.538,,,1,,0,0,0,0,0,multi_pH_from_ARS,6.3142e-01,2.8919e-03,3,0,0.099
+Phosalone,0.0035,per day,k_obs,5.0,25,25,25,compiled,ARS PPD,ARS,9RHPOU,2026-12-14,-2.456,,,1,,0,0,0,0,0,multi_pH_from_ARS,,,,,
+Profenofos,0.00666,per day,k_obs,5.0,25,25,25,compiled,ARS PPD,ARS,9CIBAG,2026-12-14,-2.177,,,1,,0,0,0,0,0,multi_pH_from_ARS,1.9817e+05,2.3158e-02,3,0,0.545
+Profenofos,2.03,per day,k_obs,9.0,25,25,25,compiled,ARS PPD,ARS,9CIBAG,2026-12-14,0.307,,,1,,0,0,0,0,0,multi_pH_from_ARS,1.9817e+05,2.3158e-02,3,0,0.545
+Oxydemeton-methyl,0.0074,per day,k_obs,5.0,25,25,25,compiled,ARS PPD,ARS,6MILES,2026-12-14,-2.131,,,1,,0,0,0,0,0,multi_pH_from_ARS,2.6864e+04,1.1433e-02,3,0,0.19
+Oxydemeton-methyl,0.283,per day,k_obs,9.0,25,25,25,compiled,ARS PPD,ARS,6MILES,2026-12-14,-0.548,,,1,,0,0,0,0,0,multi_pH_from_ARS,2.6864e+04,1.1433e-02,3,0,0.19

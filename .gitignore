@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.png
+*.pdf
+outputs/
+hall_of_fame*

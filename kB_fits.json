@@ -1,0 +1,278 @@
+{
+ "Phorate": {
+  "k_A": 0.0,
+  "k_N": 0.25935280955424994,
+  "k_B": 5377.891083155151,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 0.117
+ },
+ "Phosmet": {
+  "k_A": 0.0,
+  "k_N": 1.9260129939100086,
+  "k_B": 456253.3030103988,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 1.365
+ },
+ "Parathion": {
+  "k_A": 0.0,
+  "k_N": 0.003636578380642916,
+  "k_B": 325.5156649535904,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 0.057
+ },
+ "Diazinon": {
+  "k_A": 5192.017836795693,
+  "k_N": 0.005889116305865744,
+  "k_B": 306.51744443211953,
+  "n_pH": 3,
+  "boundary": [
+   false,
+   false,
+   false
+  ],
+  "max_logres": 0.11
+ },
+ "Sulfotep": {
+  "k_A": 0.0,
+  "k_N": 0.10561060830584576,
+  "k_B": 0.0,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   true
+  ],
+  "max_logres": 0.099
+ },
+ "Chlorpyrifos-methyl": {
+  "k_A": 0.0,
+  "k_N": 0.038588802800894745,
+  "k_B": 1470.5028393463163,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 0.177
+ },
+ "Fenamiphos": {
+  "k_A": 0.0,
+  "k_N": 0.0028918852802639794,
+  "k_B": 0.6314238000877371,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 0.099
+ },
+ "Malathion": {
+  "k_A": 0.0,
+  "k_N": 0.08805697972641924,
+  "k_B": 130691.53312723522,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 1.132
+ },
+ "Chlorfenvinphos": {
+  "k_A": 0.0,
+  "k_N": 0.009377178032557332,
+  "k_B": 198.25755034849874,
+  "n_pH": 4,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 0.075
+ },
+ "Phosphamidon": {
+  "k_A": 0.0,
+  "k_N": 0.02235195125864902,
+  "k_B": 6757.143679520343,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 0.118
+ },
+ "Pyridaphenthion": {
+  "k_A": 0.0,
+  "k_N": 0.01654126557647008,
+  "k_B": 906.7834811038072,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 0.236
+ },
+ "Quinalphos": {
+  "k_A": 7.335803328365346,
+  "k_N": 0.0227897406636227,
+  "k_B": 387.9490747275429,
+  "n_pH": 4,
+  "boundary": [
+   false,
+   false,
+   false
+  ],
+  "max_logres": 0.108
+ },
+ "Trichlorfon": {
+  "k_A": 0.0,
+  "k_N": 0.18025470533193147,
+  "k_B": 3166553.883566905,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 1.491
+ },
+ "Oxydemeton-methyl": {
+  "k_A": 0.0,
+  "k_N": 0.011433409871441258,
+  "k_B": 26863.57793070812,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 0.19
+ },
+ "Chlorpyrifos": {
+  "k_A": 0.0,
+  "k_N": 0.017425850109698698,
+  "k_B": 2630.8014340944765,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 0.287
+ },
+ "Dimethoate": {
+  "k_A": 0.0,
+  "k_N": 0.006125540939701343,
+  "k_B": 14636.710249654858,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 0.881
+ },
+ "Disulfoton": {
+  "k_A": 4.890998663775423,
+  "k_N": 0.006014371483934672,
+  "k_B": 256.8730769469864,
+  "n_pH": 3,
+  "boundary": [
+   false,
+   false,
+   false
+  ],
+  "max_logres": 0.222
+ },
+ "Methamidophos": {
+  "k_A": 0.0,
+  "k_N": 0.08032944689313351,
+  "k_B": 13368.898610750219,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 1.604
+ },
+ "Fenitrothion": {
+  "k_A": 0.0,
+  "k_N": 0.008053293270531604,
+  "k_B": 366.7923566204741,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 0.135
+ },
+ "Profenofos": {
+  "k_A": 0.0,
+  "k_N": 0.023158052093260384,
+  "k_B": 198174.42089032423,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 0.545
+ },
+ "Methyl parathion": {
+  "k_A": 0.0,
+  "k_N": 0.013435716247984302,
+  "k_B": 750.118767915245,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 0.128
+ },
+ "Fenthion": {
+  "k_A": 0.0,
+  "k_N": 0.015818402323353267,
+  "k_B": 291.4349665586726,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 0.046
+ },
+ "Azinphos-methyl": {
+  "k_A": 0.0,
+  "k_N": 0.013354921223638735,
+  "k_B": 16424.99398928512,
+  "n_pH": 3,
+  "boundary": [
+   true,
+   false,
+   false
+  ],
+  "max_logres": 0.1
+ }
+}

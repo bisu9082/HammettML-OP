@@ -1,0 +1,15 @@
+# Core analysis and figures
+numpy
+scipy
+matplotlib
+# Cascade network (grid2x2.py, g31c.py, g32b.py, seeds_abl*.py)
+torch
+# Hierarchical between-source scatter, tau (ai2.py)
+pymc
+arviz
+# Symbolic regression (sr_real.py)
+pysr
+# Conformer generation and descriptors (conf_sens.py)
+rdkit
+tblite
+scikit-learn

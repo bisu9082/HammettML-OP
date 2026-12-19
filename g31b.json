@@ -1,0 +1,22 @@
+{
+ "original target|real": {
+  "beta": 0.2985394678472121,
+  "slope": -2.3600449182346382e-05,
+  "beta_sd": 0.0
+ },
+ "original target|shuffled": {
+  "beta": -0.21831441215852376,
+  "slope": -6.401679124054387e-05,
+  "beta_sd": 0.1618051314868722
+ },
+ "recompiled target|real": {
+  "beta": 0.709186734904329,
+  "slope": 4.498172173808657e-05,
+  "beta_sd": 0.0
+ },
+ "recompiled target|shuffled": {
+  "beta": 0.11071406020015442,
+  "slope": 0.00011208763337422584,
+  "beta_sd": 0.2183186071417867
+ }
+}
