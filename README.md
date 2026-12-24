@@ -40,6 +40,7 @@ substituent constants or only the column they sit in.
 | `g31.py`, `g31b.py`, `g31c.py` | `g31*.json` | Coupling isolated from architecture |
 | `g32b.py`, `seeds_abl.py` | `g32b.json`, `seeds_abl.json` | Descriptor-permutation control, original target |
 | `seeds_abl_re.py` | `seeds_abl_re.json` | Descriptor-permutation control, recompiled target |
+| `seeds_abl_inputs.py` | `seeds_abl_inputs.json` | Cascade control with the substituent-constant columns deleted from the inputs, and those columns permuted at a fixed initialization |
 | `sr_real.py`, `sr_post.py` | `sr_real.json` | Symbolic regression and its sign/dominance analysis |
 | `conf_sens.py`, `conf_boot.py` | `conf_sens.json`, `conf_boot.json` | Conformer sensitivity, conformal intervals |
 
