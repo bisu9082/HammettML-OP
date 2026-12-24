@@ -1,0 +1,60 @@
+idx,name,CAS,compound_type,op_class,LG_type,WHO_class,sigma_combined
+5,Malathion,121-75-5,OP_pesticide,phosphorodithioate,alkylthio_S,III,
+26,Acephate,30560-19-1,OP_pesticide,phosphoroamidate,amide_N,II,
+61,Cresyl diphenyl phosphate,26444-49-5,OPFR_industrial,phosphate_triester,aryl_substituted,III,-0.06
+18,Disulfoton,298-04-4,OP_pesticide,phosphorodithioate,alkylthio_S,Ib,0.05
+8,Diazinon,333-41-5,OP_pesticide,phosphorothioate,heterocyclic,II,0.35
+28,Fenamiphos,22224-92-6,OP_pesticide,phosphoroamidate,aryl_substituted,Ib,-0.07
+72,Resorcinol bis(diphenyl phosphate),57583-54-7,OPFR_industrial,phosphate_triester,aryl_substituted,U,0.0
+73,Bisphenol A bis(diphenyl phosphate),5945-33-5,OPFR_industrial,phosphate_triester,aryl_substituted,III,0.0
+53,Cyanophos,2636-26-2,OP_pesticide,phosphorothioate,aryl_substituted,II,0.66
+55,Phosphamidon,13171-21-6,OP_pesticide,phosphate,vinyl,Ib,
+6,Chlorpyrifos,2921-88-2,OP_pesticide,phosphorothioate,heterocyclic,II,0.7
+2,Methyl parathion,298-00-0,OP_pesticide,phosphorothioate,aryl_substituted,Ib,0.78
+29,Chlorfenvinphos,470-90-6,OP_pesticide,phosphate,vinyl,Ib,
+41,Crotoxyphos,7700-17-6,OP_pesticide,phosphate,vinyl,II,
+3,Paraoxon,311-45-5,OP_pesticide,phosphate,aryl_substituted,Ia,0.78
+43,Edifenphos,17109-49-8,OP_pesticide,phosphorothioate,alkylthio_S,II,-0.01
+57,Famphur,52-85-7,OP_pesticide,phosphorothioate,aryl_substituted,Ib,0.65
+68,Tris(2-chloroethyl) phosphate,115-96-8,OPFR_industrial,phosphate_triester,alkyl_Cl,II,0.385
+21,Azinphos-methyl,86-50-0,OP_pesticide,phosphorodithioate,heterocyclic,Ib,0.85
+62,2-Ethylhexyl diphenyl phosphate,1241-94-7,OPFR_industrial,phosphate_triester,aryl_substituted,III,0.0
+33,Pirimiphos-ethyl,23505-41-1,OP_pesticide,phosphorothioate,heterocyclic,II,0.25
+38,Demeton-S-methyl,919-86-8,OP_pesticide,phosphorothioate,alkylthio_S,Ib,
+24,Methidathion,950-37-8,OP_pesticide,phosphorodithioate,heterocyclic,Ib,0.6
+71,Tris(2-butoxyethyl) phosphate,78-51-3,OPFR_industrial,phosphate_triester,alkyl_O,III,0.2
+44,Heptenophos,23560-59-0,OP_pesticide,phosphate,vinyl,II,
+16,Naled,300-76-5,OP_pesticide,phosphate,vinyl,II,1.1
+10,Fenitrothion,122-14-5,OP_pesticide,phosphorothioate,aryl_substituted,II,0.71
+32,Pirimiphos-methyl,29232-93-7,OP_pesticide,phosphorothioate,heterocyclic,II,0.25
+60,Tricresyl phosphate,1330-78-5,OPFR_industrial,phosphate_triester,aryl_substituted,U,-0.17
+17,Phorate,298-02-2,OP_pesticide,phosphorodithioate,alkylthio_S,Ia,0.1
+45,Sulfotep,3689-24-5,OP_pesticide,phosphorodithioate,phosphorus_bridge,Ia,
+51,Bromophos-ethyl,4824-78-6,OP_pesticide,phosphorothioate,aryl_substituted,Ib,0.97
+4,Methyl paraoxon,950-35-6,OP_pesticide,phosphate,aryl_substituted,Ia,0.78
+35,Quinalphos,13593-03-8,OP_pesticide,phosphorothioate,heterocyclic,Ib,0.5
+31,Profenofos,41198-08-7,OP_pesticide,phosphorothioate,aryl_substituted,II,0.35
+11,Fenthion,55-38-9,OP_pesticide,phosphorothioate,aryl_substituted,II,-0.07
+63,Trimethyl phosphate,512-56-1,OPFR_industrial,phosphate_triester,alkyl,II,0.0
+69,Tris(1-chloro-2-propyl) phosphate,13674-84-5,OPFR_industrial,phosphate_triester,alkyl_Cl,III,0.3
+50,Bromophos,2104-96-3,OP_pesticide,phosphorothioate,aryl_substituted,III,0.97
+7,Chlorpyrifos-methyl,5598-13-0,OP_pesticide,phosphorothioate,heterocyclic,III,0.7
+39,Phenthoate,2597-03-7,OP_pesticide,phosphorodithioate,alkylthio_S,II,
+65,Tributyl phosphate,126-73-8,OPFR_industrial,phosphate_triester,alkyl,II,-0.13
+12,Monocrotophos,6923-22-4,OP_pesticide,phosphate,vinyl,Ib,
+59,Triphenyl phosphate,115-86-6,OPFR_industrial,phosphate_triester,aryl_simple,III,0.0
+42,EPN,2104-64-5,OP_pesticide,phosphonothioate,aryl_substituted,Ib,0.78
+47,Crufomate,299-86-5,OP_pesticide,phosphoroamidate,aryl_substituted,II,0.17
+23,Phosmet,732-11-6,OP_pesticide,phosphorodithioate,heterocyclic,Ib,0.5
+20,Ethion,563-12-2,OP_pesticide,phosphorodithioate,alkylthio_S,II,
+36,Triazophos,24017-47-8,OP_pesticide,phosphorothioate,heterocyclic,II,0.45
+1,Parathion,56-38-2,OP_pesticide,phosphorothioate,aryl_substituted,Ia,0.78
+48,Pyridaphenthion,119-12-0,OP_pesticide,phosphorothioate,heterocyclic,II,0.5
+13,Dichlorvos,62-73-7,OP_pesticide,phosphate,vinyl,Ib,0.8
+54,Pyrazophos,13457-18-6,OP_pesticide,phosphorothioate,heterocyclic,II,0.55
+15,Trichlorfon,52-68-6,OP_pesticide,phosphonate,alkyl,II,
+14,Mevinphos,7786-34-7,OP_pesticide,phosphate,vinyl,Ia,
+67,Triisobutyl phosphate,126-71-6,OPFR_industrial,phosphate_triester,alkyl,III,-0.125
+37,Oxydemeton-methyl,301-12-2,OP_pesticide,phosphorothioate,alkylthio_S,II,
+66,Tris(2-ethylhexyl) phosphate,78-42-2,OPFR_industrial,phosphate_triester,alkyl,U,-0.1
+9,Dimethoate,60-51-5,OP_pesticide,phosphorodithioate,alkylthio_S,II,

@@ -58,11 +58,18 @@ pip install -r requirements.txt
 python fig1_final.py
 ```
 
-The result files in this repository are the ones the manuscript reports, so the
-figures can be regenerated without rerunning the fits. The cascade network takes
-roughly a minute per seed on CPU; `seeds_abl.py` and `seeds_abl_re.py` run
-twenty-four seeds each and take about a minute in total. Both are deterministic:
-rerunning either reproduces its JSON byte for byte.
+The repository is self-contained. `pkg/run/ml/results/` holds the model inputs
+the diagnostics read, so a fresh clone runs without any file from outside it.
+
+The result files here are the ones the manuscript reports, so the figures can be
+regenerated without rerunning the fits. The cascade network takes roughly a
+minute per seed on CPU; `seeds_abl.py` and `seeds_abl_re.py` run twenty-four
+seeds each and take a few minutes in total.
+
+Everything is deterministic. Running the two ablation scripts in a clean clone
+reproduces `seeds_abl.json` and `seeds_abl_re.json` byte for byte, and running
+`fig1_final.py`, `figS1_final.py` and `toc.py` reproduces the figures of the
+manuscript pixel for pixel.
 
 ## Licence
 
