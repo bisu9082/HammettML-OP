@@ -1,14 +1,22 @@
 # HammettML-OP
 
-Data and code for *Embedded physical constraints in hydrolysis prediction: three
-diagnostics, a data-derived scale, and a shuffle control*.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25403881.svg)](https://doi.org/10.5281/zenodo.25403881)
+
+Data and code for *Auditing an embedded Hammett constraint in QSPR models of
+organophosphorus hydrolysis: three diagnostics, a data-derived scale, and a
+descriptor-permutation control*.
+
+Every release is archived at Zenodo. The DOI above,
+[10.5281/zenodo.25403881](https://doi.org/10.5281/zenodo.25403881), always
+resolves to the latest version; each release also has a DOI of its own, listed
+on the Zenodo record.
 
 The paper audits whether a Hammett relationship written into a machine-learning
 model of organophosphorus hydrolysis actually constrains it. Three diagnostics
-(an initialisation sweep, a profiled loss, an ablation) are calibrated against
-the between-source scatter of the compiled kinetic data, and a shuffle control
-asks whether any ablation is reading the substituent constants or only the
-column they sit in.
+(an initialization sweep, a profiled loss, an ablation) are calibrated against
+the between-source scatter of the compiled kinetic data, and a
+descriptor-permutation control asks whether any ablation is reading the
+substituent constants or only the column they sit in.
 
 ## Data
 
@@ -17,7 +25,7 @@ column they sit in.
 | `recollect/recollected_v5.csv` | Recompiled hydrolysis records, 132 rows: 117 retrieved kinetic records for 46 compounds plus 15 documented unsuccessful retrievals. Rate constants in d<sup>-1</sup>. |
 | `pkg/bakboyeon1_ml_package/data/master_dataset_FINAL.csv` | The 73 compounds, with the original compiled target, substituent constants and WHO acute hazard class. |
 | `gfn2_descriptors_73.csv` | GFN2-xTB descriptors, single lowest-energy conformer. |
-| `ph_canonical.csv` | Per-compound outcome of the five rate-law gates of Section 2.5. |
+| `ph_canonical.csv` | Per-compound outcome of the five rate-law gates described in the Methods. |
 
 ## Analysis
 
@@ -30,8 +38,8 @@ column they sit in.
 | `grid2x2.py`, `grid_ctrl.py` | `grid2x2.json` | Cascade sweep, profile and ablation |
 | `curves.py` | `curves.json` | Sweep and profile curves, linear specifications |
 | `g31.py`, `g31b.py`, `g31c.py` | `g31*.json` | Coupling isolated from architecture |
-| `g32b.py`, `seeds_abl.py` | `g32b.json`, `seeds_abl.json` | Shuffle control, original target |
-| `seeds_abl_re.py` | `seeds_abl_re.json` | Shuffle control, recompiled target |
+| `g32b.py`, `seeds_abl.py` | `g32b.json`, `seeds_abl.json` | Descriptor-permutation control, original target |
+| `seeds_abl_re.py` | `seeds_abl_re.json` | Descriptor-permutation control, recompiled target |
 | `sr_real.py`, `sr_post.py` | `sr_real.json` | Symbolic regression and its sign/dominance analysis |
 | `conf_sens.py`, `conf_boot.py` | `conf_sens.json`, `conf_boot.json` | Conformer sensitivity, conformal intervals |
 
@@ -51,11 +59,25 @@ asks for: TIFF, RGB with any transparency composited onto white, and the
 resolution tagged for a 175 mm printed width. No pixel is resampled, so the
 converted files carry the same image data as the PNGs.
 
-## Reproducing
+## Installation
+
+Python 3.11 or later. From a clone of the repository:
 
 ```
 pip install -r requirements.txt
-python fig1_final.py
+```
+
+`requirements-lock.txt` pins the exact versions under which the deposited
+results were reproduced byte for byte (Python 3.13, CPU); install from it
+instead if a newer release of a dependency changes a number. There is nothing to
+build: the scripts are run from the repository root.
+
+## Reproducing
+
+```
+python seeds_abl.py        # descriptor-permutation control, original target
+python seeds_abl_re.py     # the same on the recompiled target
+python fig1_final.py       # Figure 1 from the files the two scripts write
 ```
 
 The repository is self-contained. `pkg/run/ml/results/` holds the model inputs
@@ -71,6 +93,28 @@ reproduces `seeds_abl.json` and `seeds_abl_re.json` byte for byte, and running
 `fig1_final.py`, `figS1_final.py` and `toc.py` reproduces the figures of the
 manuscript pixel for pixel.
 
+Several scripts reuse the setup of an earlier one by executing its source up to
+a named marker line (for example `g31.py` up to `TARG = {`). The marker strings
+are part of the code path; keep them intact if you reformat.
+
+## Code style
+
+The code is formatted with [black](https://github.com/psf/black); the
+configuration is in `pyproject.toml`, and `black --check .` passes.
+
+## Questions and problems
+
+Please open an issue at
+<https://github.com/bisu9082/HammettML-OP/issues>.
+
+## Citing
+
+Cite the Zenodo record: Kang K (2026) HammettML-OP: recompiled organophosphorus
+hydrolysis dataset, diagnostics and descriptor-permutation code. Zenodo.
+https://doi.org/10.5281/zenodo.25403881
+
 ## Licence
 
-CC BY 4.0. See `LICENSE`.
+Code (`*.py`) is released under the MIT licence, see `LICENSE`. Data and result
+files (`*.csv`, `*.json`, `*.npy`, figures) are released under CC BY 4.0, see
+`LICENSE-DATA`.

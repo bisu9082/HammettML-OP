@@ -1,0 +1,10 @@
+{
+  "title": "HammettML-OP: recompiled organophosphorus hydrolysis dataset, diagnostics and descriptor-permutation code",
+  "upload_type": "software",
+  "description": "Data and code for the manuscript 'Auditing an embedded Hammett constraint in QSPR models of organophosphorus hydrolysis: three diagnostics, a data-derived scale, and a descriptor-permutation control'. Contains the recompiled hydrolysis dataset with record-level provenance (117 kinetic records for 46 compounds and 15 documented absences), the model inputs, every analysis and figure script, and the result files the scripts write. Code is released under the MIT licence; data and result files under CC BY 4.0.",
+  "creators": [
+    {"name": "Kang, Ku", "affiliation": "CBRN Defense Research Institute, Seoul, Republic of Korea", "orcid": "0000-0001-8739-218X"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["QSPR", "Hammett relationship", "organophosphorus hydrolysis", "descriptor permutation", "Y-randomization", "model validation"]
+}
