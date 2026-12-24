@@ -112,7 +112,7 @@ d.grid(axis="y",ls="-",lw=.55,color=HAIR,zorder=0); d.set_axisbelow(True)
 d.tick_params(labelsize=7.0,pad=2.5)
 
 for ax_,l,t in [(a,"A","Three Hammett-term couplings"),
-                (b,"B","Sensitivity to $\\beta$ initialisation"),
+                (b,"B","Sensitivity to $\\beta$ initialization"),
                 (c,"C","Fixed-$\\beta$ loss profiles"),
                 (d,"D","Ablation with measured and shuffled $\\sigma$")]:
     head(ax_,l,t)

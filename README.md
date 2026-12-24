@@ -43,7 +43,13 @@ column they sit in.
 `figS1_final.py` regenerate Figures 1 to 4 and Figure S1 from the files above.
 Run them from the repository root; all paths are relative to it. Each writes a
 PNG at 600 dpi for a 171 mm column width and a vector PDF. `toc.py` writes the
-table-of-contents graphic at 8 by 4 cm.
+graphical abstract at 8 by 4 cm.
+
+`make_tiff.py` is a post-processing step, not part of the analysis. It takes the
+figures the scripts above produce and rewrites them as the artwork the journal
+asks for: TIFF, RGB with any transparency composited onto white, and the
+resolution tagged for a 175 mm printed width. No pixel is resampled, so the
+converted files carry the same image data as the PNGs.
 
 ## Reproducing
 

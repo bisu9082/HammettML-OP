@@ -36,14 +36,14 @@ ax.set_xlabel(r"median ablation / $\tau$",fontsize=11.5,labelpad=3)
 for sp in ("top","right"): ax.spines[sp].set_visible(False)
 ax.grid(axis="x",color="#E2E2E2",lw=0.8,zorder=0); ax.set_axisbelow(True)
 
-fig.text(0.012,0.985,"Ablation size says nothing without a shuffle control",
-         fontsize=13.5,fontweight="bold",va="top")
+fig.text(0.012,0.985,"Ablation size says nothing without a Y-randomization control",
+         fontsize=13.0,fontweight="bold",va="top")
 ax.legend(handles=[Line2D([],[],marker="o",ls="",ms=7,color=VER,label=r"measured $\sigma$"),
                    Line2D([],[],marker="o",ls="",ms=7,mfc="white",mec=BLU,mew=2.0,
                           color=BLU,label=r"shuffled $\sigma$")],
           loc="upper left",bbox_to_anchor=(-0.012,1.165),frameon=False,ncol=2,
           fontsize=10.5,handletextpad=0.25,columnspacing=1.3,borderpad=0.0)
 
-fig.savefig("ms/figures/toc_graphic.png",dpi=300,facecolor="white")
-fig.savefig("ms/figures/toc_graphic.pdf",dpi=300,facecolor="white")
+fig.savefig("toc_graphic.png",dpi=300,facecolor="white")
+fig.savefig("toc_graphic.pdf",dpi=300,facecolor="white")
 for r in rows: print("%-20s meas %.3f+-%.3f  shuf %.3f+-%.3f"%r)

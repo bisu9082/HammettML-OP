@@ -30,11 +30,11 @@ for Ea,c,m in ((50e3,"#c0392b","o"),(80e3,"#e67e22","s")):
 a.axvline(TAU,color="#333",ls="--",lw=1.4)
 a.text(TAU*0.985,0.45,"$\\tau$ = %.2f log"%TAU,rotation=90,ha="right",va="center",fontsize=9.5)
 a.set_xlim(0,0.42); a.set_ylim(0,1.02)
-a.set_xlabel("|shift in normalised log $k$| (log units)",fontsize=10.5)
+a.set_xlabel("|shift in normalized log $k$| (log units)",fontsize=10.5)
 a.set_ylabel("cumulative fraction of records",fontsize=10.5)
 a.set_title("A   Sensitivity to activation energy",fontsize=17,loc="left",fontweight="bold",pad=10)
 a.legend(fontsize=9,frameon=False,loc="lower left",bbox_to_anchor=(0.015,0.02))
-a.text(0.072,0.66,"112 records, re-normalised to 25$^\\circ$C\nfrom the adopted 65.4 kJ mol$^{-1}$",
+a.text(0.072,0.66,"112 records, re-normalized to 25$^\\circ$C\nfrom the adopted 65.4 kJ mol$^{-1}$",
        fontsize=8.6,va="top",linespacing=1.35)
 b=ax[1]
 data=[]
