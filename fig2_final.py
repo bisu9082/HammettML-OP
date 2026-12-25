@@ -4,22 +4,50 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib as _mpl
 
+INK, MUT, HAIR = "#15212b", "#5b6b78", "#e3e8ec"
 _mpl.rcParams.update(
     {
         "font.family": "Inter",
-        "axes.edgecolor": "#333333",
-        "xtick.color": "#333333",
-        "ytick.color": "#333333",
-        "axes.labelcolor": "#15212b",
-        "text.color": "#15212b",
-        "pdf.fonttype": 42,
-        "savefig.facecolor": "white",
+        "font.size": 7.4,
+        "text.color": INK,
+        "axes.labelcolor": INK,
+        "axes.linewidth": 0.9,
+        "axes.edgecolor": "#6b7a86",
+        "xtick.color": "#6b7a86",
+        "ytick.color": "#6b7a86",
+        "xtick.labelcolor": MUT,
+        "ytick.labelcolor": MUT,
+        "xtick.major.width": 0.9,
+        "ytick.major.width": 0.9,
+        "xtick.major.size": 3.2,
+        "ytick.major.size": 3.2,
+        "axes.spines.top": False,
+        "axes.spines.right": False,
         "mathtext.fontset": "custom",
         "mathtext.rm": "Inter",
         "mathtext.it": "Inter:italic",
         "mathtext.bf": "Inter:bold",
+        "legend.fontsize": 7.2,
+        "pdf.fonttype": 42,
+        "savefig.facecolor": "white",
     }
 )
+
+
+def head(fig, ax, lab, title, dx=0.062):
+    p = ax.get_position()
+    x, y = p.x0 - dx, p.y1 + 0.085
+    fig.text(x, y, lab, fontsize=11, weight="bold", color=INK, va="top")
+    fig.text(
+        x + 0.030, y - 0.002, title, fontsize=9.2, weight="bold", color=INK, va="top"
+    )
+
+
+def tidy(ax, axis="both"):
+    ax.grid(axis=axis, ls="-", lw=0.55, color=HAIR, zorder=0)
+    ax.set_axisbelow(True)
+    ax.tick_params(labelsize=7.0, pad=2.5)
+
 
 from collections import defaultdict
 
@@ -62,7 +90,8 @@ def r2(x, y):
     return 1 - ((y - M @ b) ** 2).sum() / st if st > 0 else np.nan
 
 
-fig, (ax, axb) = plt.subplots(1, 2, figsize=(13.2, 5.4))
+fig, (ax, axb) = plt.subplots(1, 2, figsize=(171 / 25.4, 3.05))
+fig.subplots_adjust(left=0.078, right=0.985, top=0.855, bottom=0.165, wspace=0.27)
 sizes = list(range(5, len(X) + 1))
 dist = []
 for s in sizes:
@@ -73,37 +102,27 @@ for s in sizes:
     dist.append(np.array([q for q in vv if np.isfinite(q)]))
 bp = ax.boxplot(dist, positions=sizes, widths=0.62, showfliers=False, patch_artist=True)
 for b in bp["boxes"]:
-    b.set(facecolor="#dfe6ee", edgecolor="#5b6b7c", linewidth=0.9)
+    b.set(facecolor="#dfe6ee", edgecolor="#5b6b7c", linewidth=0.7)
 for k in ("whiskers", "caps", "medians"):
     for e in bp[k]:
-        e.set(color="#5b6b7c", linewidth=1.0)
+        e.set(color="#5b6b7c", linewidth=0.8)
 full = r2(X, Y)
-ax.plot(len(X), full, "o", ms=10, color="#1a1a1a", zorder=5)
+ax.plot(len(X), full, "o", ms=5.2, color="#1a1a1a", zorder=5)
 ax.annotate(
     "full sample\nn = %d, $r^2$ = %.3f" % (len(X), full),
     xy=(len(X), full),
-    xytext=(len(X) - 2.6, 0.46),
-    fontsize=9.5,
-    arrowprops=dict(arrowstyle="->", color="#1a1a1a", lw=1.1),
+    xytext=(len(X) - 3.4, 0.47),
+    fontsize=7.0,
+    arrowprops=dict(arrowstyle="->", color="#1a1a1a", lw=0.8),
 )
-ax.set_xlabel("subsample size", fontsize=11)
-ax.set_ylabel("$r^2$  ($\\sigma_{combined}$ vs log $k_B$)", fontsize=11)
-ax.set_title(
-    "A   Correlation across subsample sizes",
-    fontsize=20,
-    loc="left",
-    fontweight="bold",
-    pad=10,
-)
+ax.set_xlabel("subsample size", fontsize=8.0, labelpad=3)
+ax.set_ylabel("$r^2$ of $\\sigma$ against log $k_B$", fontsize=8.0, labelpad=3)
 ax.set_ylim(-0.02, 1.0)
 ax.set_xlim(sizes[0] - 0.9, sizes[-1] + 0.9)
 tk = sizes[::2]
 ax.set_xticks(tk)
 ax.set_xticklabels([str(t) for t in tk])
-ax.grid(axis="y", alpha=0.25, lw=0.6)
-ax.set_axisbelow(True)
-for sp in ("top", "right"):
-    ax.spines[sp].set_visible(False)
+tidy(ax, "y")
 
 
 # Panel B
@@ -114,10 +133,10 @@ def strip(items, x, c, lab, mk="o"):
         xs,
         ys,
         mk,
-        ms=9,
+        ms=5.0,
         color=c,
         mec="white",
-        mew=1.2,
+        mew=0.7,
         alpha=0.95,
         label="%s (n=%d)" % (lab, len(ys)),
     )
@@ -125,51 +144,42 @@ def strip(items, x, c, lab, mk="o"):
 
 strip(A, 0.0, "#0072B2", "one source per pH")
 strip(B, 1.0, "#D55E00", "two sources at one pH", mk="^")
-axb.axhline(floor, color="#444444", ls="--", lw=1.2)
+axb.axhline(floor, color="#444444", ls="--", lw=0.9)
 axb.text(
     -0.50,
-    floor + 0.025,
-    "highest residual with no duplicated pH: %.2f log" % floor,
-    fontsize=8.8,
+    floor + 0.022,
+    "no duplicated pH: at most %.2f" % floor,
+    fontsize=6.8,
     ha="left",
     va="bottom",
     color="#444444",
 )
-lab = sorted([(n, v) for n, v in B if v > floor + 0.05], key=lambda x: -x[1])
-ypos = []
+lab = sorted([(n, v) for n, v in B if v > floor + 0.05], key=lambda x: x[1])
+prev = floor - 0.02
 for n, v in lab:
-    yy = v
-    while any(abs(yy - p) < 0.055 for p in ypos):
-        yy -= 0.055
-    ypos.append(yy)
+    yy = max(v, prev + 0.078)
+    prev = yy
     axb.annotate(
         n,
         (1.045, v),
-        xytext=(1.17, yy),
-        fontsize=8.6,
+        xytext=(1.19, yy),
+        fontsize=6.8,
         va="center",
         color="#D55E00",
-        arrowprops=dict(arrowstyle="-", color="#D55E00", lw=0.7, shrinkA=0, shrinkB=2),
+        arrowprops=dict(arrowstyle="-", color="#D55E00", lw=0.6, shrinkA=0, shrinkB=2),
     )
 axb.set_xlim(-0.55, 1.80)
 axb.set_xticks([0, 1])
-axb.set_xticklabels(["one source\nper pH", "two sources\nat one pH"], fontsize=10)
-axb.set_ylabel("max residual of the rate law (log units)", fontsize=11)
-axb.set_title(
-    "B   Pooled-fit residuals and duplicated pH",
-    fontsize=20,
-    loc="left",
-    fontweight="bold",
-    pad=10,
+axb.set_xticklabels(["one source\nper pH", "two sources\nat one pH"])
+axb.set_ylabel("max residual of the rate law (log units)", fontsize=8.0, labelpad=3)
+axb.legend(
+    frameon=False, loc="upper left", bbox_to_anchor=(0.0, 1.0), handletextpad=0.3
 )
-axb.legend(fontsize=9, frameon=False, loc="upper left", bbox_to_anchor=(0.0, 1.0))
-axb.grid(axis="y", alpha=0.25, lw=0.6)
-axb.set_axisbelow(True)
 axb.set_ylim(-0.04, 1.14)
-for sp in ("top", "right"):
-    axb.spines[sp].set_visible(False)
-plt.tight_layout(pad=1.4)
-plt.savefig("fig2_final.png", dpi=306)
+tidy(axb, "y")
+head(fig, ax, "A", "Correlation across subsample sizes")
+head(fig, axb, "B", "Pooled-fit residuals and duplicated pH")
+plt.savefig("fig2_final.png", dpi=600)
 plt.savefig("fig2_final.pdf")
 print("noise floor (중복 없는 화합물 최대 잔차) = %.3f log, n=%d" % (floor, len(A)))
 print("floor 초과 (중복 있음): %d/%d" % (sum(1 for _, v in B if v > floor), len(B)))

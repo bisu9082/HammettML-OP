@@ -109,8 +109,8 @@ fig = plt.figure(figsize=(171 / 25.4, 148 / 25.4), facecolor="white")
 
 
 def header(x, y, l, t):
-    fig.text(x, y, l, fontsize=12, weight="bold", color=dark, va="top")
-    fig.text(x + 0.034, y - 0.001, t, fontsize=10, weight="bold", color=dark, va="top")
+    fig.text(x, y, l, fontsize=11, weight="bold", color=dark, va="top")
+    fig.text(x + 0.034, y - 0.001, t, fontsize=9.2, weight="bold", color=dark, va="top")
 
 
 # --- A
