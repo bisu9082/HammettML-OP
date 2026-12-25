@@ -24,6 +24,7 @@ substituent constants or only the column they sit in.
 |---|---|
 | `recollect/recollected_v5.csv` | Recompiled hydrolysis records, 132 rows: 117 retrieved kinetic records for 46 compounds plus 15 documented unsuccessful retrievals. Rate constants in d<sup>-1</sup>. |
 | `pkg/bakboyeon1_ml_package/data/master_dataset_FINAL.csv` | The 73 compounds, with the original compiled target, substituent constants and WHO acute hazard class. |
+| `smiles_73.csv` | Structures of the 73 compounds as SMILES, with CAS number, PubChem CID and the source each structure was recovered from. |
 | `gfn2_descriptors_73.csv` | GFN2-xTB descriptors, single lowest-energy conformer. |
 | `ph_canonical.csv` | Per-compound outcome of the five rate-law gates described in the Methods. |
 
@@ -35,7 +36,7 @@ substituent constants or only the column they sit in.
 | `diag5.py`, `refit_log.py` | `kB_fits.json`, `kB_fits_log.json` | Pooled basic rate constants |
 | `ai2.py` | `ai2_hier.json` | Hierarchical between-source scatter, tau |
 | `floor_src.py` | `floor_by_source.json` | Per-compound source disagreement |
-| `grid2x2.py`, `grid_ctrl.py` | `grid2x2.json` | Cascade sweep, profile and ablation |
+| `grid2x2.py`, `grid_ctrl.py` | `grid2x2.json`, `grid_ctrl.json` | Cascade sweep, profile and ablation |
 | `curves.py` | `curves.json` | Sweep and profile curves, linear specifications |
 | `g31.py`, `g31b.py`, `g31c.py` | `g31*.json` | Coupling isolated from architecture |
 | `g32b.py`, `seeds_abl.py` | `g32b.json`, `seeds_abl.json` | Descriptor-permutation control, original target |
@@ -89,10 +90,21 @@ regenerated without rerunning the fits. The cascade network takes roughly a
 minute per seed on CPU; `seeds_abl.py` and `seeds_abl_re.py` run twenty-four
 seeds each and take a few minutes in total.
 
-Everything is deterministic. Running the two ablation scripts in a clean clone
-reproduces `seeds_abl.json` and `seeds_abl_re.json` byte for byte, and running
-`fig1_final.py`, `figS1_final.py` and `toc.py` reproduces the figures of the
-manuscript pixel for pixel.
+Every script was rerun in a copy holding only the deposited files, and each
+output was compared with the deposited one.
+
+- Byte for byte: `canon_fits.json`, `ph_canonical.csv`, `kB_fits.json`,
+  `kB_fits_log.json`, `floor_by_source.json`, `grid2x2.json`, `grid_ctrl.json`,
+  `curves.json`, `g31.json`, `g31b.json`, `g31c.json`, `g32b.json`,
+  `seeds_abl.json`, `seeds_abl_re.json`, `seeds_abl_inputs.json`,
+  `conf_boot.json` and `sr_real.json`.
+- To floating-point tolerance: `ai2_hier.json` (Markov chain Monte Carlo; every
+  stored value within 1e-6) and `conf_sens.json` (within 1e-11).
+- Pixel for pixel: Figures 1 to 4, Figure S1 and the graphical abstract.
+
+`conf_sens.py` takes its input and output as arguments:
+`python conf_sens.py smiles_73.csv conf_sens.json`. `gfn2_descriptors_73.csv` is
+deposited as data and has no generating script here.
 
 Several scripts reuse the setup of an earlier one by executing its source up to
 a named marker line (for example `g31.py` up to `TARG = {`). The marker strings
